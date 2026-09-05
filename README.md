@@ -1,4 +1,4 @@
-# Awesome Elon Musk [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awesomelistsio/awesome)
+# Awesome Elon Musk [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
 
 [![GitHub Sponsors](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awesomelistsio) &nbsp; 
 [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) &nbsp; 
@@ -72,11 +72,11 @@ Elon Musk is one of the most influential tech entrepreneurs of the 21st century.
 
 ## Related Awesome Lists
 
-- [Awesome Space Technology](https://github.com/awesomelistsio/awesome-space-technology)
-- [Awesome AI](https://github.com/awesomelistsio/awesome-ai)
-- [Awesome Quantum Computing](https://github.com/awesomelistsio/awesome-quantum-computing)
-- [Awesome Robotics](https://github.com/awesomelistsio/awesome-robotics)
-- [Awesome Electric Vehicles](https://github.com/awesomelistsio/awesome-ev)
+- [Awesome Space Technology](https://github.com/brandonhimpfen/awesome-space-technology)
+- [Awesome AI](https://github.com/brandonhimpfen/awesome-ai)
+- [Awesome Quantum Computing](https://github.com/brandonhimpfen/awesome-quantum-computing)
+- [Awesome Robotics](https://github.com/brandonhimpfen/awesome-robotics)
+- [Awesome Electric Vehicles](https://github.com/brandonhimpfen/awesome-ev)
   
 ## Contribute
 
